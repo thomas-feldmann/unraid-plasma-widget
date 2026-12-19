@@ -1,0 +1,15 @@
+{
+    "KPackageStructure": "Plasma/Applet",
+    "KPlugin": {
+        "Authors": [{ "Name": "Thomas Feldmann" }],
+        "Category": "System Information",
+        "Description": "Array, disks, containers and virtual machines of your Unraid server",
+        "Icon": "network-server",
+        "Id": "io.github.thomas_feldmann.unraid",
+        "License": "MIT",
+        "Name": "Unraid Status",
+        "Version": "1.0",
+        "Website": "https://github.com/thomas-feldmann/unraid-plasma-widget"
+    },
+    "X-Plasma-API-Minimum-Version": "6.0"
+}
